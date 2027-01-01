@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:bread",
+    "C": "unsweat-heat:cheese"
+  },
+  "pattern": [
+    "CC",
+    "BB"
+  ],
+  "result": {
+    "id": "unsweat-heat:cheesecake"
+  }
+}

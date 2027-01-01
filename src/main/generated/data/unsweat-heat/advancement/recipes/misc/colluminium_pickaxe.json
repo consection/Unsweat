@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_colluminium_pickaxe": {
+      "conditions": {
+        "items": [
+          {
+            "items": "unsweat-heat:colluminium_pickaxe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "unsweat-heat:colluminium_pickaxe"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_colluminium_pickaxe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "unsweat-heat:colluminium_pickaxe"
+    ]
+  }
+}

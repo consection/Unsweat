@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cheesecake": {
+      "conditions": {
+        "items": [
+          {
+            "items": "unsweat-heat:cheesecake"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "unsweat-heat:cheesecake"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_cheesecake"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "unsweat-heat:cheesecake"
+    ]
+  }
+}

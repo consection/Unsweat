@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "unsweat-heat",
+	"version": "${version}",
+	"name": "Unsweat heat",
+	"description": "This mod will help you beat minecraft easier by adding some random stuffs, idk you go figure it out yourself lol",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/unsweat-heat/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.consection.unsweat.UnsweatHeat"
+		],
+		"fabric-datagen": [
+			"net.consection.unsweat.UnsweatHeatDataGenerator"
+		]
+	},
+	"mixins": [
+		"unsweat-heat.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

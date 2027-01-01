@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "unsweat-heat:colluminium"
+  },
+  "pattern": [
+    "C C",
+    "CCC",
+    " C "
+  ],
+  "result": {
+    "id": "unsweat-heat:fork"
+  }
+}

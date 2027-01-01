@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_compacted_peat": {
+      "conditions": {
+        "items": [
+          {
+            "items": "unsweat-heat:compacted_peat"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "unsweat-heat:compacted_peat"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_compacted_peat"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "unsweat-heat:compacted_peat"
+    ]
+  }
+}

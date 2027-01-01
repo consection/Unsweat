@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_fork": {
+      "conditions": {
+        "items": [
+          {
+            "items": "unsweat-heat:fork"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "unsweat-heat:fork"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_fork"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "unsweat-heat:fork"
+    ]
+  }
+}

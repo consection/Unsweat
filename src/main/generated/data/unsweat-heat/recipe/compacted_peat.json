@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "unsweat-heat:peat",
+    "unsweat-heat:peat",
+    "unsweat-heat:peat",
+    "unsweat-heat:peat",
+    "unsweat-heat:peat",
+    "unsweat-heat:peat",
+    "unsweat-heat:peat",
+    "unsweat-heat:peat",
+    "unsweat-heat:peat"
+  ],
+  "result": {
+    "id": "unsweat-heat:compacted_peat"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 1.5,
+  "group": "unsweat",
+  "ingredient": "minecraft:milk_bucket",
+  "result": {
+    "id": "unsweat-heat:cheese"
+  }
+}

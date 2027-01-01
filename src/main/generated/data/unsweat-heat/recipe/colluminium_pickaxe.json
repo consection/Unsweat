@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "unsweat-heat:colluminium",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "CCC",
+    " S ",
+    " S "
+  ],
+  "result": {
+    "id": "unsweat-heat:colluminium_pickaxe"
+  }
+}

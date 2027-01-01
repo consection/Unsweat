@@ -1,0 +1,20 @@
+{
+  "item.unsweat-heat.peat": "Peat",
+  "item.unsweat-heat.colluminium": "Colluminium",
+  "item.unsweat-heat.butter": "A chunk of Butter",
+  "item.unsweat-heat.fools_gold": "Fool's gold",
+  "item.unsweat-heat.fork": "comically large fork",
+  "item.unsweat-heat.cheese": "Cheese",
+  "item.unsweat-heat.flour": "Bag of flour",
+  "item.unsweat-heat.cheesecake": "Cheesecake",
+ 	"item.unsweat-heat.colluminium_axe": "Colluminium Axe",
+    "item.unsweat-heat.colluminium_pickaxe": "Colluminium Pickaxe",
+	"item.unsweat-heat.colluminium_shovel": "Colluminium Shovel",
+	"item.unsweat-heat.colluminium_hoe": "Colluminium Hoe",
+	
+
+  "block.unsweat-heat.compacted_peat": "Block of Compacted Peat",
+
+  "creativemodetab.unsweatheat.items": "Unsweat Items",
+  "creativemodetab.unsweatheat.blocks": "Unsweat Blocks"
+}

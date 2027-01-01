@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:sulfur",
+    "minecraft:sulfur",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "unsweat-heat:fools_gold"
+  }
+}
